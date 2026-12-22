@@ -2,6 +2,8 @@
 
 Sou Lucas Marques Feitosa, especialista em Data Science e Analytics (MBA USP/ESALQ) e mestre em Ciência Política e Relações Internacionais (UFPB). Uso R e Python para transformar dados públicos e documentos em respostas para perguntas concretas.
 
+**Contato:** [LinkedIn](https://www.linkedin.com/in/lucas-feitosa-741487201/) | [lucaas.feitosa@hotmail.com](mailto:lucaas.feitosa@hotmail.com)
+
 ![Variação das exportações da Paraíba por produto](02-analise-exploratoria/imagens/variacao_produtos.png)
 
 *As exportações da Paraíba caíram 17,7% em 2025. A causa foi um único produto, o coque de petróleo: sem ele, teriam crescido 4%.*
