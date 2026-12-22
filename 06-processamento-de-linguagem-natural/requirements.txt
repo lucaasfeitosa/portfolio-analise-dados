@@ -1,0 +1,6 @@
+openpyxl
+pandas
+scikit-learn
+tensorflow>=2.16,<2.20
+tf-keras>=2.16,<2.20
+transformers>=4.40,<5

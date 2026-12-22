@@ -1,0 +1,33 @@
+# Dados e resultados ficam fora do repositório
+*.csv
+*.xlsx
+*.xls
+*.rds
+*.RData
+*.docx
+*.pdf
+*.png
+!**/imagens/*.png
+*.bib
+*.json
+*.txt
+!requirements.txt
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+
+# Configurações locais e senhas
+.Renviron
+.env
+
+# R
+.Rproj.user/
+.Rhistory
+
+# Python
+__pycache__/
+venv/
+.venv/
+.spyproject/

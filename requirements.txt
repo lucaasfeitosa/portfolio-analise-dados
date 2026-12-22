@@ -1,0 +1,14 @@
+chardet
+geopandas
+matplotlib
+networkx
+nltk
+numpy
+openpyxl
+pandas>=2.1
+prince>=0.13
+scikit-learn>=1.4
+scipy
+seaborn>=0.13
+statsmodels
+wordcloud
